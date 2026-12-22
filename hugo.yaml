@@ -81,6 +81,10 @@ menu:
       name: Services
       url: /services/
       weight: 20
+    - identifier: plans
+      name: Plans
+      url: /plans/
+      weight: 25
     - identifier: products
       name: Products
       url: /products/
@@ -102,6 +106,10 @@ menu:
       name: Services
       url: /services/
       weight: 20
+    - identifier: plans
+      name: Plans
+      url: /plans/
+      weight: 25
     - identifier: products
       name: Products
       url: /products/
